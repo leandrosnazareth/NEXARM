@@ -1,0 +1,15 @@
+# Arquivos de spec (OpenSpec e specs do Kiro)
+openspec/
+.kiro/
+
+# Configurações de assistentes de IA
+.claude/
+.cursor/
+.windsurf/
+.codeium/
+.continue/
+.aider*
+CLAUDE.md
+AGENTS.md
+.cursorrules
+.clinerules
